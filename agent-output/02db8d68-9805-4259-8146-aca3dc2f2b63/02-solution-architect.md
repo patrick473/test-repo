@@ -9,7 +9,7 @@
 
 ### Key Decisions
 - **REQ-001 / REQ-002:** File created at root with exact content `hello world`.
-- **Encoding:** UTF-8 (default).
+- **Encoding:** The file will be saved using UTF-8 encoding to ensure compatibility.
 - **Newline:** Trailing newline included for POSIX compliance.
 
 ### Risks & Open Decisions
